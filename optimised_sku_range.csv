@@ -1,0 +1,81 @@
+sku_id,sku_name,category,subcategory,brand,avg_rev_per_store,total_revenue,inclusion_reason,status,countries_stocked
+SKU0027,BrandC Chips,Snacks,Chips,BrandC,1837191.105,3674382.21,Core — both Germany stores,Keep,
+SKU0018,BrandF Water,Beverages,Water,BrandF,1710020.4,3420040.8,Core — both Germany stores,Keep,
+SKU0092,BrandB Soap,Personal Care,Soap,BrandB,1556638.65,3113277.3,Core — both Germany stores,Keep,
+SKU0026,BrandB Chips,Snacks,Chips,BrandB,1536348.22,3072696.44,Core — both Germany stores,Keep,
+SKU0099,BrandC Toothpaste,Personal Care,Toothpaste,BrandC,1421136.4249999998,2842272.8499999996,Core — both Germany stores,Keep,
+SKU0061,BrandA Cheese,Dairy,Cheese,BrandA,1405508.7,2811017.4,Core — both Germany stores,Keep,
+SKU0100,BrandD Toothpaste,Personal Care,Toothpaste,BrandD,1353219.12,2706438.24,Core — both Germany stores,Keep,
+SKU0041,BrandE Biscuits,Snacks,Biscuits,BrandE,1240590.23,2481180.46,Core — both Germany stores,Keep,
+SKU0097,BrandA Toothpaste,Personal Care,Toothpaste,BrandA,1125846.42,2251692.84,Core — both Germany stores,Keep,
+SKU0038,BrandB Biscuits,Snacks,Biscuits,BrandB,1093395.35,2186790.7,Core — both Germany stores,Keep,
+SKU0058,BrandD Milk,Dairy,Milk,BrandD,1085448.315,2170896.63,Core — both Germany stores,Keep,
+SKU0002,BrandB Soda,Beverages,Soda,BrandB,1003713.75,2007427.5,Core — both Germany stores,Keep,
+SKU0045,BrandC Nuts,Snacks,Nuts,BrandC,992563.66,1985127.32,Core — both Germany stores,Keep,
+SKU0060,BrandF Milk,Dairy,Milk,BrandF,969279.75,1938559.5,Core — both Germany stores,Keep,
+SKU0001,BrandA Soda,Beverages,Soda,BrandA,939229.06,1878458.12,Core — both Germany stores,Keep,
+SKU0047,BrandE Nuts,Snacks,Nuts,BrandE,915556.025,1831112.05,Core — both Germany stores,Keep,
+SKU0048,BrandF Nuts,Snacks,Nuts,BrandF,909610.55,1819221.1,Core — both Germany stores,Keep,
+SKU0070,BrandD Detergent,Home Care,Detergent,BrandD,746661.405,1493322.81,Core — both Germany stores,Keep,
+SKU0054,BrandF Yogurt,Dairy,Yogurt,BrandF,732401.3999999999,1464802.7999999998,Core — both Germany stores,Keep,
+SKU0068,BrandB Detergent,Home Care,Detergent,BrandB,730534.975,1461069.95,Core — both Germany stores,Keep,
+SKU0020,BrandB Energy drink,Beverages,Energy drink,BrandB,718186.27,1436372.54,Core — both Germany stores,Keep,
+SKU0078,BrandF Softener,Home Care,Softener,BrandF,545128.3999999999,1090256.7999999998,Core — both Germany stores,Keep,
+SKU0053,BrandE Yogurt,Dairy,Yogurt,BrandE,510389.025,1020778.05,Core — both Germany stores,Keep,
+SKU0081,BrandC Cleaner,Home Care,Cleaner,BrandC,508319.025,1016638.05,Core — both Germany stores,Keep,
+SKU0076,BrandD Softener,Home Care,Softener,BrandD,495676.16000000003,991352.3200000001,Core — both Germany stores,Keep,
+SKU0023,BrandE Energy drink,Beverages,Energy drink,BrandE,494139.975,988279.95,Core — both Germany stores,Keep,
+SKU0049,BrandA Yogurt,Dairy,Yogurt,BrandA,490422.4,980844.8,Core — both Germany stores,Keep,
+SKU0036,BrandF Chocolate,Snacks,Chocolate,BrandF,476010.93,952021.86,Core — both Germany stores,Keep,
+SKU0007,BrandA Juice,Beverages,Juice,BrandA,464020.975,928041.95,Core — both Germany stores,Keep,
+SKU0024,BrandF Energy drink,Beverages,Energy drink,BrandF,420840.4,841680.8,Core — both Germany stores,Keep,
+SKU0033,BrandC Chocolate,Snacks,Chocolate,BrandC,411866.99,823733.98,Core — both Germany stores,Keep,
+SKU0093,BrandC Soap,Personal Care,Soap,BrandC,400426.905,800853.81,Core — both Germany stores,Keep,
+SKU0072,BrandF Detergent,Home Care,Detergent,BrandF,344600.33999999997,689200.6799999999,Core — both Germany stores,Keep,
+SKU0090,BrandF Shampoo,Personal Care,Shampoo,BrandF,340700.06,681400.12,Core — both Germany stores,Keep,
+SKU0031,BrandA Chocolate,Snacks,Chocolate,BrandA,327886.19999999995,655772.3999999999,Core — both Germany stores,Keep,
+SKU0012,BrandF Juice,Beverages,Juice,BrandF,321237.39,642474.78,Core — both Germany stores,Keep,
+SKU0098,BrandB Toothpaste,Personal Care,Toothpaste,BrandB,310552.46499999997,621104.9299999999,Core — both Germany stores,Keep,
+SKU0095,BrandE Soap,Personal Care,Soap,BrandE,307123.71,614247.42,Core — both Germany stores,Keep,
+SKU0035,BrandE Chocolate,Snacks,Chocolate,BrandE,298053.18,596106.36,Core — both Germany stores,Keep,
+SKU0014,BrandB Water,Beverages,Water,BrandB,294218.80000000005,588437.6000000001,Core — both Germany stores,Keep,
+SKU0017,BrandE Water,Beverages,Water,BrandE,289556.54000000004,579113.0800000001,Core — both Germany stores,Keep,
+SKU0046,BrandD Nuts,Snacks,Nuts,BrandD,286262.67000000004,572525.3400000001,Core — both Germany stores,Keep,
+SKU0087,BrandC Shampoo,Personal Care,Shampoo,BrandC,284173.025,568346.05,Core — both Germany stores,Keep,
+SKU0063,BrandC Cheese,Dairy,Cheese,BrandC,271419.29,542838.58,Core — both Germany stores,Keep,
+SKU0096,BrandF Soap,Personal Care,Soap,BrandF,263673.15,527346.3,Core — both Germany stores,Keep,
+SKU0066,BrandF Cheese,Dairy,Cheese,BrandF,262957.855,525915.71,Core — both Germany stores,Keep,
+SKU0077,BrandE Softener,Home Care,Softener,BrandE,219338.745,438677.49,Core — both Germany stores,Keep,
+SKU0039,BrandC Biscuits,Snacks,Biscuits,BrandC,205703.5,411407.0,Core — both Germany stores,Keep,
+SKU0021,BrandC Energy drink,Beverages,Energy drink,BrandC,204461.37,408922.74,Core — both Germany stores,Keep,
+SKU0101,BrandE Toothpaste,Personal Care,Toothpaste,BrandE,196763.725,393527.45,Core — both Germany stores,Keep,
+SKU0056,BrandB Milk,Dairy,Milk,BrandB,150784.595,301569.19,Core — both Germany stores,Keep,
+SKU0040,BrandD Biscuits,Snacks,Biscuits,BrandD,149523.68,299047.36,Core — both Germany stores,Keep,
+SKU0015,BrandC Water,Beverages,Water,BrandC,143038.13,286076.26,Core — both Germany stores,Keep,
+SKU0019,BrandA Energy drink,Beverages,Energy drink,BrandA,127034.645,254069.29,Core — both Germany stores,Keep,
+SKU0051,BrandC Yogurt,Dairy,Yogurt,BrandC,120584.88,241169.76,Core — both Germany stores,Keep,
+SKU0008,BrandB Juice,Beverages,Juice,BrandB,118877.075,237754.15,Core — both Germany stores,Keep,
+SKU0037,BrandA Biscuits,Snacks,Biscuits,BrandA,118801.08,237602.16,Core — both Germany stores,Keep,
+SKU0062,BrandB Cheese,Dairy,Cheese,BrandB,114534.475,229068.95,Core — both Germany stores,Keep,
+SKU0065,BrandE Cheese,Dairy,Cheese,BrandE,82205.58,164411.16,Core — both Germany stores,Keep,
+SKU0029,BrandE Chips,Snacks,Chips,BrandE,82067.1,164134.2,Core — both Germany stores,Keep,
+SKU0055,BrandA Milk,Dairy,Milk,BrandA,71555.4,143110.8,Core — both Germany stores,Keep,
+SKU0050,BrandB Yogurt,Dairy,Yogurt,BrandB,28252.64,56505.28,Core — both Germany stores,Keep,
+SKU0057,BrandC Milk,Dairy,,BrandC,1442157.9533333331,4326473.859999999,High-performing peer SKU,Keep,3.0
+SKU0064,BrandD Cheese,Dairy,,BrandD,1360728.975,5442915.9,High-performing peer SKU,Keep,4.0
+SKU0028,BrandD Chips,Snacks,,BrandD,1158483.375,4633933.5,High-performing peer SKU,Keep,4.0
+SKU0079,BrandA Cleaner,Home Care,,BrandA,1122442.585,2244885.17,High-performing peer SKU,Keep,2.0
+SKU0005,BrandE Soda,Beverages,,BrandE,1075361.3599999999,4301445.4399999995,High-performing peer SKU,Keep,4.0
+SKU0013,BrandA Water,Beverages,,BrandA,917326.8166666668,2751980.45,High-performing peer SKU,Keep,3.0
+SKU0094,BrandD Soap,Personal Care,,BrandD,914840.71,3659362.84,High-performing peer SKU,Keep,4.0
+SKU0069,BrandC Detergent,Home Care,,BrandC,832119.6000000001,1664239.2000000002,High-performing peer SKU,Keep,2.0
+SKU0032,BrandB Chocolate,Snacks,,BrandB,821737.35,821737.35,High-performing peer SKU,Keep,1.0
+SKU0082,BrandD Cleaner,Home Care,,BrandD,714768.9500000001,2144306.85,High-performing peer SKU,Keep,3.0
+SKU0074,BrandB Softener,Home Care,,BrandB,711066.7399999999,2133200.2199999997,High-performing peer SKU,Keep,3.0
+SKU0071,BrandE Detergent,Home Care,,BrandE,552961.4033333333,1658884.21,High-performing peer SKU,Keep,3.0
+SKU0080,BrandB Cleaner,Home Care,,BrandB,453556.42500000005,907112.8500000001,High-performing peer SKU,Keep,2.0
+SKU0009,BrandC Juice,Beverages,,BrandC,415649.145,1662596.58,High-performing peer SKU,Keep,4.0
+SKU0044,BrandB Nuts,Snacks,,BrandB,984604.1933333334,2953812.58,Peer-only — excluded by Germany,Remove,3.0
+SKU0089,BrandE Shampoo,Personal Care,,BrandE,576603.2433333333,1729809.73,Peer-only — excluded by Germany,Remove,3.0
+SKU0022,BrandD Energy drink,Beverages,,BrandD,192397.41,769589.64,Peer-only — excluded by Germany,Remove,4.0
+SKU0083,BrandE Cleaner,Home Care,,BrandE,240565.69999999998,721697.1,Peer-only — excluded by Germany,Remove,3.0
